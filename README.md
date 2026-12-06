@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rohan Bansod 👋
 
-<!--
-**rohanbansod/rohanbansod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA student (Semester 1) at Ajeenkya DY Patil, Pune  
+🐍 Learning Python, one small step at a time  
+🤖 Working toward GenAI projects and a developer job  
+📍 Pune, India
 
-Here are some ideas to get you started:
+## What I'm doing now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Studying for my first-semester MCA exams
+- Learning Python basics
+- Setting up my GitHub before my first real project
+
+## What's next
+
+After exams I'm building my first project and putting it here. Watch this space.
+
+---
+
+*New to coding. Everyone starts somewhere.*
